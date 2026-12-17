@@ -1,0 +1,38 @@
+extends: default
+configuration:
+  pageTitle: Crónicas de las Moonshae
+  locale: es-ES
+  baseUrl: juandn.github.io/moonshaes-campaing-web
+  analytics: null
+  publishAssets: referenced
+  theme:
+    typography:
+      header: Uncial Antiqua
+      body: EB Garamond
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#e8ede7"
+        lightgray: "#c9d3c8"
+        gray: "#6d7d72"
+        darkgray: "#2f3b34"
+        dark: "#16352b"
+        secondary: "#1d5c63"
+        tertiary: "#8a6418"
+        highlight: rgba(29, 92, 99, 0.10)
+        textHighlight: "#d9b44a66"
+      darkMode:
+        light: "#0e1a22"
+        lightgray: "#23393f"
+        gray: "#6f8a8c"
+        darkgray: "#c8d6d0"
+        dark: "#e6efe9"
+        secondary: "#6fd6c4"
+        tertiary: "#d1a954"
+        highlight: rgba(111, 214, 196, 0.10)
+        textHighlight: "#d1a95455"
+plugins:
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links: {}

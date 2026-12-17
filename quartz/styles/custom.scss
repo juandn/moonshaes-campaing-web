@@ -1,0 +1,26 @@
+@use "./variables.scss" as *;
+
+body { font-size: 1.12rem; }
+
+/* Trenza celta: el único adorno fuerte de la web */
+$trenza: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16'%3E%3Cg fill='none' stroke='%23a47f2c' stroke-width='2'%3E%3Cpath d='M0 3C12 3 12 13 24 13S36 3 48 3'/%3E%3Cpath d='M0 13C12 13 12 3 24 3S36 13 48 13'/%3E%3C/g%3E%3C/svg%3E");
+
+.article-title::after, article hr {
+  content: "";
+  display: block;
+  height: 16px;
+  border: 0;
+  background: $trenza repeat-x center;
+}
+.article-title::after { margin-top: 0.5rem; max-width: 288px; }
+
+article table { border-top: 3px double var(--tertiary); }
+
+/* Ficha de PNJ o lugar: > [!ficha] */
+.callout[data-callout="ficha"] {
+  --color: var(--tertiary);
+  --border: var(--tertiary);
+  --bg: var(--highlight);
+  border: 3px double var(--tertiary);
+  border-radius: 14px 2px;
+}
