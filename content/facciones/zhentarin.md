@@ -1,11 +1,14 @@
 ---
 title: Zhentarim
-tags: [faccion]
+tags: [facción]
 alias: zhents, zhentarim, los zhentarim, la Red Negra.
 ---
 > [!ficha] Zhentarim
 > **Isla: todo el archipiélago, todo Faerûn**
 > **Afiliación: Organización independiente.**
+
+
+![Zhentarim|](https://static.wikia.nocookie.net/forgottenrealms/images/4/49/5e_Zhentarim_Symbol.png/revision/latest?cb=20181102094601)
 
 Los Zhentarim, también conocidos como la Red Negra , es una compañía mercenaria y una gran organización mercantil en Faerûn, con mas de 200 años de existencia, tienen una fama terrible de ladrones egoístas , espías, asesinos y magos malévolos. En los últimos tiempos después de muchos problemas en el continente su imagen mejoró al volver a sus orígenes como mercenarios ofreciendo seguridad privada y logística mercantil.
 

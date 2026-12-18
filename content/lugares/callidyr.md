@@ -15,7 +15,7 @@ Caer Callidyrr es una extensa ciudad portuaria que se alzaba a la sombra del eno
 
 Al igual que muchas otras ciudades, Callidyrr tenía barrios marginales, ahora mas que barrios marginales hay zonas de los barrios mas peligrosas sobre todo en los barrios mas populares como los muelles, el barrio del lobo y el barrio bajo.
 
-El puerto de la ciudad en La bahia del PezBlanco está protegido por el rompeolas y un muro de contención que se dice construyeron los propios druidas.
+El puerto de la ciudad en La bahía del PezBlanco está protegido por el rompeolas y un muro de contención que se dice construyeron los propios druidas.
 
 ## Habitantes
 - [[Alto Rey Derid Kendrick]]

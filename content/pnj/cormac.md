@@ -5,7 +5,7 @@ tags: [pnj]
 > [!ficha] Cormac Torc-na-Gleann
 > **Pueblo:* Ffolk*
 > **Se le encuentra en: Callidyrr, Tierras del Clan Torc-na-Gleann  **
-> ** Cargos: Miembro del sequito de su padre en Callidyr **
+> ** Cargos: Miembro del séquito de su padre en Callidyr **
 
 ![[cormac.png]]
 

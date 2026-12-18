@@ -18,5 +18,5 @@ A diferencia de los santuarios ocultos y reclusos del interior profundo, Loch-na
 
 ## Habitantes
 - [[cadoc| Cadoc del Estanque]]
-- [[orin| Orgin "Paso Gris"]]
+- [[orin| Orin "Paso Gris"]]
 - [[brighid|Brighid de los Lindes]]
