@@ -1,5 +1,5 @@
 ---
-title: ogham
+title: Ogham
 aliases: [ogham]
 draft: true
 ---

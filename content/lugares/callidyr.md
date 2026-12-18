@@ -19,5 +19,5 @@ El puerto de la ciudad en La bahia del PezBlanco está protegido por el rompeola
 
 ## Habitantes
 - [[Alto Rey Derid Kendrick]]
-- [[Eamonn]]
-- [[Cormac]]
+- [[eamonn|Eamonn Torc-na-Gleann]]
+- [[Cormac|Cormac Torc-na-Gleann]]

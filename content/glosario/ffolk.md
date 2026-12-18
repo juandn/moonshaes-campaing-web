@@ -2,4 +2,4 @@
 title: Ffolk
 aliases: [ffolk, los ffolk]
 ---
-Ejemplo: pueblo de raíz celta que habita la mayor parte de las islas.
+La cultura humana originaria de las islas, en tiempos enfrestados a los norteños ahora unidos bajo la dinastia Kendrick.

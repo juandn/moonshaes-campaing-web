@@ -12,6 +12,6 @@ A diferencia de los santuarios ocultos y reclusos del interior profundo, Loch-na
 - **El Archivo y la Biblioteca:** Ubicada junto al estanque y al salón, combina estanterías protegidas de la humedad con tablillas de pizarra, varas grabadas con [[ogham]], corteza tratada con savia y árboles de corteza inscrita en lenguaje druídico, donde se reúnen crónicas, herbarios y registros sobre los Pozos Lunares.
 
 ## Habitantes
-- [[cadoc]]
-- [[orin]]
-- [[brighid]]
+- [[cadoc| Cadoc del Estanque]]
+- [[orin| Orgin "Paso Gris"]]
+- [[brighid|Brighid de los Lindes]]
