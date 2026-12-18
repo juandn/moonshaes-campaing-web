@@ -2,6 +2,11 @@
 title: Loch-na-Llyfr
 tags: [lugar]
 ---
+---
+> [!ficha] Loch-na-Llyfr
+> **Isla: Alaron**
+> **Gobierna: Arboleda de druidas de Alaron**
+
 
 ## La Arboleda del Saber en el Lindero de Dernall
 ![[lochnallyfr.png]]

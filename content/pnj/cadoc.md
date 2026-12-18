@@ -2,7 +2,7 @@
 title: Cadoc del Estanque
 tags: [pnj]
 ---
-> [!ficha] Nombre
+> [!ficha] Cadoc del Estanque
 > **Pueblo: ffolk**
 > **Se le encuentra en: Loch-na-Llyfr**
 

@@ -3,7 +3,7 @@ title: Callidyrr
 tags: [lugar]
 
 ---
-> [!ficha] Nombre
+> [!ficha] Callidyrr
 > **Isla: Alaron**
 > **Gobierna: Alto Rey Derid Kendrick**
 

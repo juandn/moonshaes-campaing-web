@@ -3,8 +3,8 @@ title: Brighid de los Lindes
 tags: [pnj]
 ---
 > [!ficha] Brighid de los Lindes
-> **Pueblo:*Medianos de Alaron*
-> **Se le encuentra en:*Loch-na-Llyfr, casi siempre en ruta*
+> ** Pueblo: Medianos de Alaron ** 
+> ** Se le encuentra en: Loch-na-Llyfr, casi siempre en ruta. **
 
 ![[brighid.png]]
 
