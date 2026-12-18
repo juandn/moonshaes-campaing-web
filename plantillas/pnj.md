@@ -6,6 +6,7 @@ draft: true
 > [!ficha] Nombre
 > **Pueblo:**
 > **Se le encuentra en:**
-> **Actitud:**
 
-## Lo que sabe el grupo
+![[foto.jpeg]]
+
+## Descripción

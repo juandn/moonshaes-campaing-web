@@ -13,3 +13,5 @@ A diferencia de los santuarios ocultos y reclusos del interior profundo, Loch-na
 
 ## Habitantes
 - [[cadoc]]
+- [[orin]]
+- [[brighid]]

@@ -12,7 +12,7 @@ Las criaturas feéricas abundan y los gigantes acechan en las neblinosas islas L
 La isla lunshayana de Alaron alberga una gran población de ffolks. Derid Kendrick, el alto rey de las Lunshaes, vive en Caer Callidyrr, una fortaleza que se alza sobre la ciudad de Callidyrr. Los norteños viven en la mitad septentrional de la isla, donde cuidan ovejas y trabajan en minas en la cordillera Buenaltura.
 
 ### Callidyrr
-![[Callidyrr.png]]
+![[Callidyrr_illustration.png]]
 La capital, junto al castillo.
 ### Bosque Dernall
 El bosque mas grande de Alaron alberga la población mas grande de feéricos de Alaron pero también una problemática población de goblins, hobgoblins y osgos que salen a hacer ataques fuera de los lindes del bosque.
