@@ -3,7 +3,8 @@ title: Las islas Moonshae
 ---
 Crónica de nuestra campaña: lo que el grupo sabe, ha visto y ha oído.
 
-- [[trasfondo/las-islas|Historia y pueblos]]
-- [[lugares/index|Lugares]]
+- [[trasfondo/HerrumbreYHerrumbrosos|Historia]]
 - [[pnj/index|Personajes]]
-- [[sesiones/index|Diario de sesiones]]
+- [[facciones/index|Facciones]]
+- [[geografia/moonshaes|Las Moonshaes]]
+- [[religion/madretierra|La Madre Tierra]]

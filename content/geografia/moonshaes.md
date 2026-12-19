@@ -1,9 +1,13 @@
+---
+title: Las Moonshaes
+---
+
 Las Moonshaes estaban dominadas por seis islas principales y docenas, si no cientos, de islas menores, incluso las más pequeñas a menudo contaban con uno o dos pequeños pueblos.
 
 
 ![[moonshaesMuteFullMap.webp]]
 
-## ISLAS LUNSHAES
+## ISLAS MOONSHAES
 Las criaturas feéricas abundan y los gigantes acechan en las neblinosas islas Lunshaes, un archipiélago imbuido de magia feérica. Estas maravillosas islas son el hogar de dos culturas: los norteños, rudas gentes del mar, y los ffolks, gente trabajadora y práctica. Antaño, estas culturas se alzaban en armas la una contra la otra, pero se unieron bajo el gobierno de la dinastía Kendrick. Los ffolks adoran a la Madre Tierra, una encarnación divina de las islas Lunshaes. Unas fuentes de magia natural llamadas manantiales lunares son sus ventanas al mundo. Druidas y exploradores cuidan de los manantiales lunares y los protegen frente a una nueva y pérfida maldición conocida como la herrumbre. Esta maldición amenaza con convertir los manantiales lunares en pozos de aceite hediondo y a los seres vivos en hierro herrumbroso. 
 
 
