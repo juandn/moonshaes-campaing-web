@@ -1,6 +1,6 @@
 ---
 title: La Herrumbre y los herrumbrosos
-draft:true
+draft: true
 ---
 
 Hace un siglo, Amn invadió la isla de Nevada. Liderados por la Dama Erliza Darissa, los soldados de Amn dejaron secas las minas de la isla, talaron sus bosques y contaminaron sus estanques. Los lunshayanos se unieron para acabar con Erliza y expulsar a los amnianos.
