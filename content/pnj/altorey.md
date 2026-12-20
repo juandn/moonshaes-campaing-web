@@ -8,7 +8,7 @@ tags: [pnj]
 
 <div class="pareja">
 <img src="/pnj/derid-kendrick.jpeg" alt="Mapa de las islas">
-<img src="/mapas/escudo-kendrick.jpeg" alt="Isla de Gwynneth">
+<img src="/pnj/escudo-kendrick.jpeg" alt="Isla de Gwynneth">
 </div>
 
 ## Descripcion
