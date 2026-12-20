@@ -1,7 +1,6 @@
 ---
 title: Derid Kendrick
 tags: [pnj]
-draft: true
 ---
 > [!ficha] Alto Rey Derid Kendrick
 > **Pueblo: Ffolk**
