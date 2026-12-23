@@ -47,3 +47,52 @@ img[src$="#center"] {
   display: block;
   margin: 0 auto;
 }
+
+
+/* ---------- Calendario de Harptos ---------- */
+.harptos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0;
+
+  .mes, .festival {
+    background: var(--highlight);
+    border: 1px solid var(--lightgray);
+    border-radius: 12px 2px;
+    padding: 0.7rem 0.9rem 0.8rem;
+  }
+  .mes.actual { border: 3px double var(--tertiary); }
+
+  .mes {
+    h3 { margin: 0; font-size: 1.35rem; color: var(--tertiary); }
+    em { color: var(--gray); font-size: 0.9rem; }
+    table { width: 100%; margin: 0.5rem 0 0; table-layout: fixed; border: 0; border-collapse: collapse; }
+    thead { display: none; }
+    td {
+      text-align: center; padding: 0.3rem 0; border: 0; font-size: 0.95rem;
+      font-variant-numeric: tabular-nums; color: var(--gray);
+    }
+    td a { font-weight: 700; color: var(--secondary); background: transparent;
+      border-bottom: 2px solid var(--tertiary); padding: 0 0.15rem; }
+    td strong {
+      display: inline-block; min-width: 1.7em; padding: 0.1em 0.25em; border-radius: 50%;
+      background: var(--tertiary); color: var(--light);
+    }
+    td strong a { color: var(--light); border: 0; }
+    tr:nth-child(2) td { border-top: 1px dotted var(--lightgray); }
+    tr:nth-child(3) td { border-top: 1px dotted var(--lightgray); }
+  }
+
+  .festival {
+    grid-column: 1 / -1;
+    text-align: center;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    padding: 1.4rem 0 0.2rem;
+    background: $trenza repeat-x top center;
+    p { margin: 0; font-family: var(--headerFont); letter-spacing: 0.04em; }
+    strong { color: var(--tertiary); font-size: 1.15rem; }
+  }
+}
