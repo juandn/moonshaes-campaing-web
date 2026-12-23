@@ -42,3 +42,8 @@ article table { border-top: 3px double var(--tertiary); }
     flex-direction: column;
   }
 }
+
+img[src$="#center"] {
+  display: block;
+  margin: 0 auto;
+}
